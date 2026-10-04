@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Team | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">OUR TEAM</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeButton">🌙</button>
+        </nav>
+    </header>
+
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="small-title">WELCOME TO OUR PORTFOLIO</p>
+
+            <h1>
+                We are
+                <span>Team Portfolio</span>
+            </h1>
+
+            <p>
+                Xin chào! Chúng tôi là một nhóm sinh viên
+                cùng học tập, phát triển và thực hiện các
+                dự án công nghệ.
+            </p>
+
+            <a href="#team" class="button">
+                Meet Our Team
+            </a>
+        </div>
+
+    </section>
+
+<!-- Team -->
+<section id="team" class="section">
+
+    <div class="section-title">
+        <p>WHO WE ARE</p>
+        <h2>Our Team</h2>
+    </div>
+
+    <div class="team-container">
+
+        <!-- Member 1 -->
+        <div class="member-card"
+             onclick="openProfile('lan')">
+
+            <div class="avatar">
+                TL
+            </div>
+
+            <h3>Tăng Kim Lân</h3>
+
+            <p class="student-id">
+                MSSV: 21127636
+            </p>
+
+            <p>
+                Sinh viên
+            </p>
+
+            <div class="skills">
+                <span>Programming</span>
+                <span>Web</span>
+                <span>Technology</span>
+            </div>
+
+            <button class="profile-button">
+                View Profile
+            </button>
+
+        </div>
+
+
+        <!-- Member 2 -->
+        <div class="member-card"
+             onclick="openProfile('nam')">
+
+            <div class="avatar">
+                NN
+            </div>
+
+            <h3>Nhật Nam</h3>
+
+            <p class="student-id">
+                MSSV: 24127455
+            </p>
+
+            <p>
+                Sinh viên
+            </p>
+
+            <div class="skills">
+                <span>Programming</span>
+                <span>Web</span>
+                <span>Technology</span>
+            </div>
+
+            <button class="profile-button">
+                View Profile
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROFILE MODAL
+========================= -->
+
+<div id="profileModal" class="modal">
+
+    <div class="modal-content">
+
+        <button class="close-button"
+                onclick="closeProfile()">
+            ×
+        </button>
+
+        <!-- Avatar -->
+        <div id="modalAvatar" class="modal-avatar">
+            TL
+        </div>
+
+        <!-- Name -->
+        <h2 id="modalName">
+            Tăng Kim Lân
+        </h2>
+
+        <!-- Student ID -->
+        <p id="modalId" class="modal-id">
+            MSSV: 21127636
+        </p>
+
+        <!-- About -->
+        <div class="about-content">
+
+            <h3>About Me</h3>
+
+            <p id="modalAbout">
+                Xin chào! Mình là Tăng Kim Lân,
+                một sinh viên đam mê công nghệ và
+                lập trình.
+            </p>
+
+        </div>
+
+        <!-- Information -->
+        <div class="profile-info">
+
+            <div>
+                <strong>Role</strong>
+                <span id="modalRole">
+                    Student
+                </span>
+            </div>
+
+            <div>
+                <strong>Interests</strong>
+                <span id="modalInterests">
+                    Programming & Web Development
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section projects-section">
+
+        <div class="section-title">
+            <p>WHAT WE DO</p>
+            <h2>Our Projects</h2>
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Thiết kế và xây dựng các website
+                    bằng HTML, CSS và JavaScript.
+                </p>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-icon">⚙️</div>
+
+                <h3>Software Projects</h3>
+
+                <p>
+                    Phát triển các sản phẩm phần mềm
+                    phục vụ học tập và thực tế.
+                </p>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-icon">🚀</div>
+
+                <h3>Future Projects</h3>
+
+                <p>
+                    Các dự án đang được nghiên cứu
+                    và phát triển.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-title">
+            <p>GET IN TOUCH</p>
+            <h2>Contact</h2>
+        </div>
+
+        <div class="contact-box">
+
+            <p>
+                Đây là portfolio của nhóm chúng tôi.
+            </p>
+
+            <div class="members-contact">
+                <p>
+                    <strong>Tăng Kim Lân</strong>
+                    — 21127636
+                </p>
+
+                <p>
+                    <strong>Nhật Nam</strong>
+                    — 24127455
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Team Portfolio. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
